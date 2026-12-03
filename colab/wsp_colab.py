@@ -43,6 +43,7 @@ PROTOCOLS = {
     # item 4: practice generations only need the start of each answer (loops start early)
     "think35_8k": dict(thinking=True, temperature=0.6, top_p=0.95, top_k=20, presence_penalty=1.5, max_tokens=8192),
 }
+PROTOCOLS["nothink35_32k"] = {**PROTOCOLS["nothink35"], "max_tokens": 32768}
 
 
 # ===================================================================== setup
