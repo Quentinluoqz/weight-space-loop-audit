@@ -1,0 +1,5 @@
+hand_a6_kind,cut: loop,cut: no loop,cut: whitespace,finished
+cut: loop,7,67,1,34
+cut: no loop,2,30,0,6
+cut: whitespace,0,0,0,2
+finished,6,37,0,208

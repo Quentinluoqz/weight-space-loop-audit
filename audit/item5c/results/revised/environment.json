@@ -1,0 +1,1 @@
+{"vllm": "0.34.0", "transformers": "5.22.1", "torch": "2.14.0", "gpu": "NVIDIA GeForce RTX 4090, 24564 MiB", "cuda": "13.0", "model_revision": "2fc06364715b967f1860aea9cf38778875588b17"}

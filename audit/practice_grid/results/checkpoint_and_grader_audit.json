@@ -1,0 +1,19 @@
+{
+  "samples": 400,
+  "correct": 2,
+  "missing_boxed_answer": 397,
+  "emitted_close_think": 15,
+  "stopped": 286,
+  "stopped_missing_box": 283,
+  "changed": {
+    "model.language_model.layers.15.mlp.down_proj.weight": {
+      "columns": 128,
+      "sha256": "b01e65f41704b194a7b7f04c60c8e9be9bd6ca467c3afd437b8c657f774ee980"
+    },
+    "model.language_model.layers.23.mlp.down_proj.weight": {
+      "columns": 128,
+      "sha256": "2d5cf85f838d437bda953fe7badf00b077d8ce7489fb2789e62888241f981531"
+    }
+  },
+  "unchanged_tensors": 486
+}

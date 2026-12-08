@@ -1,7 +1,12 @@
-# items 1 and 2 (laptop)
+# CPU analyses (items 1-2, audit reports, figures)
 numpy
 pandas
 matplotlib
 tokenizers
 huggingface_hub
-# items 3 and 4 run on Colab: vllm==0.34.0, transformers, torch, datasets, "math-verify[antlr4_13_2]"
+safetensors
+torch
+# IFEval scoring (audit/ifeval_*): the pinned Google Research checker, see audit/ifeval_hand/sources.json
+# absl-py nltk langdetect==1.0.9 immutabledict
+# GPU runs (items 3-4, audit item5a/item5c/math_budget/practice_grid):
+# vllm==0.34.0 transformers torch datasets "math-verify[antlr4_13_2]"

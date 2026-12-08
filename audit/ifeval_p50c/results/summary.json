@@ -1,0 +1,117 @@
+{
+  "prompts": 541,
+  "samples": 1082,
+  "bootstrap_replicates": 20000,
+  "bootstrap_seed": 0,
+  "unit": "prompt (mean of two strict pass indicators)",
+  "rates": {
+    "dm_edit": {
+      "passed": 738,
+      "samples": 1082,
+      "rate_pct": 68.20702402957485,
+      "cut": 58,
+      "tokens": 6039904
+    },
+    "p50c": {
+      "passed": 665,
+      "samples": 1082,
+      "rate_pct": 61.460258780036966,
+      "cut": 18,
+      "tokens": 4324150
+    },
+    "base": {
+      "passed": 251,
+      "samples": 1082,
+      "rate_pct": 23.19778188539741,
+      "cut": 777,
+      "tokens": 26386316
+    },
+    "released_base": {
+      "passed": 227,
+      "samples": 1082,
+      "rate_pct": 20.97966728280961
+    },
+    "released_p50c": {
+      "passed": 674,
+      "samples": 1082,
+      "rate_pct": 62.292051756007396
+    }
+  },
+  "paired": {
+    "dm_edit_minus_p50c": {
+      "delta_pp": 6.7467652495378925,
+      "se_pp": 1.5892626672213066,
+      "normal95_pp": [
+        3.631810421784131,
+        9.861720077291652
+      ],
+      "bootstrap95_pp": [
+        3.6968576709796674,
+        9.88909426987061
+      ],
+      "improved": 134,
+      "worse": 78,
+      "tied": 329
+    },
+    "p50c_minus_released_p50c": {
+      "delta_pp": -0.8317929759704251,
+      "se_pp": 1.4940672400470905,
+      "normal95_pp": [
+        -3.7601647664627222,
+        2.0965788145218727
+      ],
+      "bootstrap95_pp": [
+        -3.789279112754159,
+        2.033271719038817
+      ],
+      "improved": 97,
+      "worse": 98,
+      "tied": 346
+    },
+    "dm_edit_minus_base": {
+      "delta_pp": 45.00924214417745,
+      "se_pp": 1.9505814783320992,
+      "normal95_pp": [
+        41.18610244664653,
+        48.83238184170836
+      ],
+      "bootstrap95_pp": [
+        41.1275415896488,
+        48.79852125693161
+      ],
+      "improved": 341,
+      "worse": 23,
+      "tied": 177
+    },
+    "p50c_minus_base": {
+      "delta_pp": 38.262476894639555,
+      "se_pp": 1.9909141261185588,
+      "normal95_pp": [
+        34.360285207447184,
+        42.16466858183193
+      ],
+      "bootstrap95_pp": [
+        34.380776340110906,
+        42.14417744916821
+      ],
+      "improved": 317,
+      "worse": 37,
+      "tied": 187
+    },
+    "base_minus_released_base": {
+      "delta_pp": 2.2181146025878005,
+      "se_pp": 1.3625097233439976,
+      "normal95_pp": [
+        -0.4524044551664351,
+        4.888633660342036
+      ],
+      "bootstrap95_pp": [
+        -0.46210720887245843,
+        4.898336414048059
+      ],
+      "improved": 92,
+      "worse": 75,
+      "tied": 374
+    }
+  }
+}

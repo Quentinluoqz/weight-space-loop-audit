@@ -1,0 +1,11 @@
+{
+  "revisions": {
+    "pre": "dc7cdfe2ee4154fa7e30f5b51ca41bfa40174e68",
+    "post": "2fc06364715b967f1860aea9cf38778875588b17"
+  },
+  "weights_sha256": {
+    "pre": "c2b1e5a17d9c1e27685d92ed9b382911ebb99955ecd89052d1721241adfbab6c",
+    "post": "04b1c301231dd422b8860db31311ab2721511346a32cb1e079c4c4e5f1fe4696"
+  },
+  "tensors": 488
+}

@@ -1,0 +1,16 @@
+reference,source,base_wrong,both,new_only,reference_only,neither,union
+hand_a6,all,353,42,8,112,191,162
+p50c,all,353,41,9,143,160,193
+constant_0.5x,all,353,38,12,104,199,154
+constant_0.75x,all,353,40,10,124,179,174
+constant_1x,all,353,42,8,129,174,179
+hand_a6,gsm8k,169,29,4,67,69,100
+p50c,gsm8k,169,29,4,87,49,120
+constant_0.5x,gsm8k,169,24,9,61,75,94
+constant_0.75x,gsm8k,169,28,5,79,57,112
+constant_1x,gsm8k,169,29,4,81,55,114
+hand_a6,math500,184,13,4,45,122,62
+p50c,math500,184,12,5,56,111,73
+constant_0.5x,math500,184,14,3,43,124,60
+constant_0.75x,math500,184,12,5,45,122,62
+constant_1x,math500,184,13,4,48,119,65

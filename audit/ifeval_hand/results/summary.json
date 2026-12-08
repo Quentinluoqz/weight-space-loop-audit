@@ -1,0 +1,81 @@
+{
+  "hand_a6": {
+    "prompts": 541,
+    "samples": 1082,
+    "correct": 738,
+    "accuracy": 0.6820702402957486,
+    "cut": 58,
+    "cut_rate": 0.053604436229205174,
+    "mean_tokens": 5582.166358595194,
+    "finished": 1024,
+    "acc_if_finished": 0.71484375,
+    "instruction_accuracy": 0.7440047961630696,
+    "kinds": {
+      "finished": 1024,
+      "cut: loop": 55,
+      "cut: no loop": 3
+    }
+  },
+  "paired": {
+    "unedited": {
+      "reference": 0.2097966728280961,
+      "delta": 0.4722735674676525,
+      "se": 0.01967457081122197,
+      "normal_ci95": [
+        0.4337114086776574,
+        0.5108357262576475
+      ],
+      "bootstrap_ci95": [
+        0.433456561922366,
+        0.5101663585951941
+      ],
+      "prompts_improved": 357,
+      "prompts_worse": 26,
+      "prompts_tied": 158,
+      "sample_wins": 549,
+      "sample_losses": 38
+    },
+    "p50c": {
+      "reference": 0.6229205175600739,
+      "delta": 0.059149722735674676,
+      "se": 0.01543588723996273,
+      "normal_ci95": [
+        0.028895383745347725,
+        0.08940406172600163
+      ],
+      "bootstrap_ci95": [
+        0.027726432532347505,
+        0.08964879852125693
+      ],
+      "prompts_improved": 123,
+      "prompts_worse": 70,
+      "prompts_tied": 348,
+      "sample_wins": 169,
+      "sample_losses": 105
+    }
+  },
+  "rescue_overlap_vs_p50c": {
+    "both": 410,
+    "hand_only": 139,
+    "p50c_only": 87,
+    "neither": 219,
+    "union": 636
+  },
+  "matched_first_100": {
+    "hand_a6": {
+      "repetitive_tail": 11,
+      "whitespace": 0,
+      "closed_think": 97
+    },
+    "p50c": {
+      "repetitive_tail": 5,
+      "whitespace": 0,
+      "closed_think": 98
+    },
+    "unedited": {
+      "repetitive_tail": 71,
+      "whitespace": 0,
+      "closed_think": 25
+    }
+  }
+}

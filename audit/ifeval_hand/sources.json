@@ -1,0 +1,18 @@
+{
+  "ifeval_repository": "https://github.com/google-research/google-research/tree/e6890f85757dd84e27ca6df2dd30651dafad28e0/instruction_following_eval",
+  "code_sha": "e6890f85757dd84e27ca6df2dd30651dafad28e0",
+  "files": {
+    "input_data.jsonl": "67ffeee0fcb87c317c5b08a2de85557b4a7e96ada6178aa645b4954fe4b53d49",
+    "instructions.py": "60e086f5342a03ce8e18b64bbcccf86308f523c08aa826707a562150a52f3edf",
+    "instructions_util.py": "a73797261eee5bf447e279d82a2b700b1bdd3cb1193412dbab1270a85832bc6b",
+    "instructions_registry.py": "ec92d72c264f6d906978613085db262356174300370a3fffe6fefd5969ce9cfc"
+  },
+  "python_packages": {
+    "absl-py": "2.5.1",
+    "nltk": "3.10.4",
+    "langdetect": "1.0.9",
+    "immutabledict": "4.3.1"
+  },
+  "punkt_tab_archive_sha256": "e57f64187974277726a3417ca6f181ec5403676c717672eef6a748a7b20e0106",
+  "langdetect_seed": 0
+}

@@ -1,0 +1,401 @@
+id,source,sample,correct,pred,cut,n_tokens,closed_think,kind,words,dup_tail,onset_char,onset_rel,period,ws_tail
+gsm8k_test_2,gsm8k,0,0,,1,32768,0,cut: loop,15587,0.998,89502,0.6593709884467266,76.0,False
+gsm8k_test_25,gsm8k,0,1,2,0,2126,1,finished,1031,0.0,-1,,,False
+gsm8k_test_27,gsm8k,0,0,,1,32768,0,cut: loop,21279,1.0,0,0.0,19.0,False
+gsm8k_test_28,gsm8k,0,1,25,0,16796,1,finished,9642,0.068,-1,,,False
+gsm8k_test_33,gsm8k,0,1,70,0,1917,1,finished,1013,0.002,-1,,,False
+gsm8k_test_44,gsm8k,0,1,20.00,0,4214,1,finished,2237,0.004,-1,,,False
+gsm8k_test_46,gsm8k,0,1,163,0,15930,1,finished,8714,0.132,-1,,,False
+gsm8k_test_54,gsm8k,0,0,,1,32768,1,cut: loop,18640,1.0,78282,0.6579187463103097,44.0,False
+gsm8k_test_67,gsm8k,0,1,595,0,4440,1,finished,2064,0.014,-1,,,False
+gsm8k_test_74,gsm8k,0,1,88,0,10117,1,finished,5015,0.066,-1,,,False
+gsm8k_test_79,gsm8k,0,1,70,0,6468,1,finished,3594,0.022,-1,,,False
+gsm8k_test_80,gsm8k,0,1,10,0,21060,1,finished,11099,0.25,-1,,,False
+gsm8k_test_82,gsm8k,0,0,,1,32768,0,cut: loop,13039,1.0,45131,0.542280540208717,7.0,False
+gsm8k_test_92,gsm8k,0,1,4,0,5343,1,finished,2954,0.072,-1,,,False
+gsm8k_test_93,gsm8k,0,0,40,0,25384,1,finished,14562,0.066,-1,,,False
+gsm8k_test_118,gsm8k,0,0,6,0,7991,1,finished,4792,0.034,-1,,,False
+gsm8k_test_125,gsm8k,0,0,,1,32768,0,cut: loop,13587,0.998,17088,0.22260677466863033,20.0,False
+gsm8k_test_127,gsm8k,0,1,120,0,1808,1,finished,1018,0.01,-1,,,False
+gsm8k_test_128,gsm8k,0,1,880,0,10738,1,finished,5231,0.024,-1,,,False
+gsm8k_test_141,gsm8k,0,1,400,0,11606,1,finished,6100,0.03,-1,,,False
+gsm8k_test_143,gsm8k,0,0,,1,32768,0,cut: loop,16218,0.998,59529,0.47733020788353586,30.0,False
+gsm8k_test_147,gsm8k,0,1,75,0,25242,1,finished,15841,0.552,-1,,,False
+gsm8k_test_151,gsm8k,0,1,5.00,0,7900,1,finished,4338,0.076,-1,,,False
+gsm8k_test_161,gsm8k,0,0,,1,32768,1,cut: no loop,16651,0.362,-1,,,False
+gsm8k_test_164,gsm8k,0,0,,1,32768,0,cut: loop,19085,0.998,9341,0.06656882272774924,66.0,False
+gsm8k_test_168,gsm8k,0,1,18,0,1406,1,finished,730,0.008,-1,,,False
+gsm8k_test_183,gsm8k,0,0,38,0,13991,1,finished,7732,0.134,-1,,,False
+gsm8k_test_186,gsm8k,0,1,5,0,15382,1,finished,8757,0.014,-1,,,False
+gsm8k_test_187,gsm8k,0,0,,1,32768,1,cut: loop,19778,1.0,45133,0.3818724394314906,109.0,False
+gsm8k_test_191,gsm8k,0,0,,1,32768,0,cut: loop,15901,1.0,36875,0.40499559582232286,228.0,False
+gsm8k_test_194,gsm8k,0,1,10,0,13946,1,finished,7731,0.172,-1,,,False
+gsm8k_test_202,gsm8k,0,1,100,0,2085,1,finished,1106,0.008,-1,,,False
+gsm8k_test_206,gsm8k,0,1,860,0,25900,1,finished,15253,0.074,-1,,,False
+gsm8k_test_207,gsm8k,0,1,2600,0,4167,1,finished,2077,0.034,-1,,,False
+gsm8k_test_223,gsm8k,0,1,20000,0,9495,1,finished,4992,0.066,-1,,,False
+gsm8k_test_236,gsm8k,0,0,5,0,23141,1,finished,15592,0.98,75881,0.9521334616618543,343.0,False
+gsm8k_test_237,gsm8k,0,1,90,0,5901,1,finished,3260,0.008,-1,,,False
+gsm8k_test_239,gsm8k,0,1,280,0,19074,1,finished,9587,0.028,-1,,,False
+gsm8k_test_240,gsm8k,0,1,21,0,12510,1,finished,6500,0.074,-1,,,False
+gsm8k_test_245,gsm8k,0,0,,1,32768,1,cut: no loop,18180,0.366,-1,,,False
+gsm8k_test_253,gsm8k,0,1,18,0,5529,1,finished,3111,0.034,-1,,,False
+gsm8k_test_254,gsm8k,0,1,84,0,10451,1,finished,5652,0.07,-1,,,False
+gsm8k_test_255,gsm8k,0,0,176,0,11216,1,finished,6340,0.078,-1,,,False
+gsm8k_test_266,gsm8k,0,1,118000,0,14588,1,finished,7541,0.124,-1,,,False
+gsm8k_test_276,gsm8k,0,1,9,0,12128,1,finished,6118,0.014,-1,,,False
+gsm8k_test_285,gsm8k,0,1,21,0,4456,1,finished,2493,0.02,-1,,,False
+gsm8k_test_286,gsm8k,0,1,90,0,5519,1,finished,2781,0.0,-1,,,False
+gsm8k_test_291,gsm8k,0,1,2,0,10730,1,finished,6208,0.03,-1,,,False
+gsm8k_test_299,gsm8k,0,0,,1,32768,0,cut: loop,18349,0.998,6762,0.06040780721840584,166.0,False
+gsm8k_test_300,gsm8k,0,1,78,0,6970,1,finished,3744,0.042,-1,,,False
+gsm8k_test_306,gsm8k,0,1,10,0,10375,1,finished,6099,0.03,-1,,,False
+gsm8k_test_314,gsm8k,0,1,30,0,6832,1,finished,3797,0.092,-1,,,False
+gsm8k_test_324,gsm8k,0,0,5,0,29688,1,finished,18413,0.842,97784,0.9751711398457025,103.0,False
+gsm8k_test_331,gsm8k,0,0,,1,32768,0,cut: no loop,17127,0.402,-1,,,False
+gsm8k_test_346,gsm8k,0,0,,1,32768,0,cut: loop,20913,1.0,18911,0.15660575911221658,33.0,False
+gsm8k_test_349,gsm8k,0,0,,1,32768,0,cut: loop,18364,0.998,3602,0.029362096203083294,51.0,False
+gsm8k_test_358,gsm8k,0,1,20,0,13156,1,finished,6826,0.044,-1,,,False
+gsm8k_test_369,gsm8k,0,1,1198,0,19211,1,finished,10636,0.206,-1,,,False
+gsm8k_test_376,gsm8k,0,1,15,0,11556,1,finished,6573,0.086,-1,,,False
+gsm8k_test_378,gsm8k,0,1,15,0,12819,1,finished,6826,0.034,-1,,,False
+gsm8k_test_382,gsm8k,0,0,,1,32768,1,cut: loop,16810,1.0,42914,0.42801880616556565,159.0,False
+gsm8k_test_386,gsm8k,0,1,80,0,2120,1,finished,992,0.032,-1,,,False
+gsm8k_test_387,gsm8k,0,1,\$36,0,4021,1,finished,2189,0.02,-1,,,False
+gsm8k_test_389,gsm8k,0,0,,0,10140,0,finished,6016,1.0,20075,0.4072224995839574,41.0,False
+gsm8k_test_391,gsm8k,0,1,15,0,2925,1,finished,1362,0.0,-1,,,False
+gsm8k_test_398,gsm8k,0,1,168,0,6326,1,finished,3484,0.032,-1,,,False
+gsm8k_test_408,gsm8k,0,0,,1,32768,1,cut: loop,18682,0.998,98067,0.3575368139223561,57.0,False
+gsm8k_test_416,gsm8k,0,0,"124 \text{ camels}, 56 \text{ dromedaries}",0,22460,1,finished,10118,0.006,-1,,,False
+gsm8k_test_418,gsm8k,0,1,40,0,7309,1,finished,3468,0.036,-1,,,False
+gsm8k_test_431,gsm8k,0,1,1,0,3739,1,finished,2009,0.024,-1,,,False
+gsm8k_test_440,gsm8k,0,0,,1,32768,0,cut: no loop,16828,0.02,-1,,,False
+gsm8k_test_447,gsm8k,0,1,5,0,10956,1,finished,6117,0.106,-1,,,False
+gsm8k_test_448,gsm8k,0,1,539,0,6015,1,finished,2674,0.0,-1,,,False
+gsm8k_test_451,gsm8k,0,1,11050,0,11223,1,finished,6068,0.054,-1,,,False
+gsm8k_test_452,gsm8k,0,1,50,0,5947,1,finished,3218,0.054,-1,,,False
+gsm8k_test_454,gsm8k,0,0,,1,32768,0,cut: loop,17607,1.0,52543,0.4613068181818182,94.0,False
+gsm8k_test_482,gsm8k,0,1,26,0,6073,1,finished,3333,0.08,-1,,,False
+gsm8k_test_488,gsm8k,0,1,6,0,5292,1,finished,2791,0.016,-1,,,False
+gsm8k_test_491,gsm8k,0,1,16,0,9479,1,finished,5249,0.43,-1,,,False
+gsm8k_test_495,gsm8k,0,0,,1,32768,0,cut: loop,18583,1.0,26121,0.22189922480620156,117.0,False
+gsm8k_test_497,gsm8k,0,0,,1,32768,0,cut: loop,18547,1.0,56675,0.5022653721682848,180.0,False
+gsm8k_test_499,gsm8k,0,1,10,0,2635,1,finished,1374,0.046,-1,,,False
+gsm8k_test_513,gsm8k,0,1,300,0,15384,1,finished,8155,0.038,-1,,,False
+gsm8k_test_530,gsm8k,0,0,,1,32768,0,cut: whitespace,10857,0.998,112011,0.8832258064516129,229.0,True
+gsm8k_test_532,gsm8k,0,0,,1,32768,0,cut: loop,15431,1.0,29097,0.2920124481327801,104.0,False
+gsm8k_test_533,gsm8k,0,1,300,0,4592,1,finished,2134,0.038,-1,,,False
+gsm8k_test_555,gsm8k,0,1,2,0,3573,1,finished,2021,0.034,-1,,,False
+gsm8k_test_563,gsm8k,0,1,12,0,22746,1,finished,13631,0.018,-1,,,False
+gsm8k_test_564,gsm8k,0,0,120,0,24463,1,finished,13512,0.054,-1,,,False
+gsm8k_test_575,gsm8k,0,0,12,0,5822,1,finished,3344,0.05,-1,,,False
+gsm8k_test_577,gsm8k,0,0,,1,32768,0,cut: loop,11453,1.0,36713,0.4890791542897082,8.0,False
+gsm8k_test_589,gsm8k,0,0,,1,32768,0,cut: loop,15381,1.0,93680,0.9411343827240796,6.0,False
+gsm8k_test_594,gsm8k,0,1,42,0,5091,1,finished,2637,0.01,-1,,,False
+gsm8k_test_596,gsm8k,0,0,,1,32768,0,cut: loop,17249,1.0,46002,0.25739473378958355,28.0,False
+gsm8k_test_616,gsm8k,0,1,10,0,9237,1,finished,4826,0.034,-1,,,False
+gsm8k_test_617,gsm8k,0,1,5,0,8214,1,finished,4489,0.014,-1,,,False
+gsm8k_test_621,gsm8k,0,1,3000,0,19125,1,finished,10374,0.456,-1,,,False
+gsm8k_test_635,gsm8k,0,0,,1,32768,0,cut: loop,10251,0.998,50106,0.5193283873486919,2.0,False
+gsm8k_test_637,gsm8k,0,0,,1,32768,0,cut: loop,16998,1.0,161001,0.674121593784945,47.0,False
+gsm8k_test_647,gsm8k,0,1,10,0,2831,1,finished,1533,0.002,-1,,,False
+gsm8k_test_649,gsm8k,0,0,,1,32768,0,cut: no loop,14823,0.636,-1,,,False
+gsm8k_test_655,gsm8k,0,1,10,0,7830,1,finished,4275,0.022,-1,,,False
+gsm8k_test_664,gsm8k,0,1,32,0,17279,1,finished,9723,0.402,-1,,,False
+gsm8k_test_666,gsm8k,0,0,,1,32768,0,cut: loop,16796,0.998,52906,0.5576865804991363,40.0,False
+gsm8k_test_676,gsm8k,0,1,240,0,8375,1,finished,4007,0.026,-1,,,False
+gsm8k_test_681,gsm8k,0,1,298,0,10515,1,finished,5940,0.128,-1,,,False
+gsm8k_test_682,gsm8k,0,1,80,0,8388,1,finished,4292,0.046,-1,,,False
+gsm8k_test_686,gsm8k,0,1,80,0,6828,1,finished,3703,0.012,-1,,,False
+gsm8k_test_687,gsm8k,0,0,,1,32768,0,cut: loop,20997,1.0,55711,0.28604097189137684,82.0,False
+gsm8k_test_701,gsm8k,0,0,80,0,23855,1,finished,16064,0.896,85436,0.9564053060970293,154.0,False
+gsm8k_test_717,gsm8k,0,1,\$5.00,0,5765,1,finished,2969,0.07,-1,,,False
+gsm8k_test_721,gsm8k,0,0,,1,32768,0,cut: loop,19504,1.0,63716,0.3559521977740165,131.0,False
+gsm8k_test_724,gsm8k,0,0,,1,32768,0,cut: loop,18615,1.0,131061,0.3540412725709372,53.0,False
+gsm8k_test_731,gsm8k,0,1,1,0,7825,1,finished,4309,0.052,-1,,,False
+gsm8k_test_733,gsm8k,0,0,\frac{20}{3},0,8966,1,finished,4999,0.0,-1,,,False
+gsm8k_test_734,gsm8k,0,0,2,0,29949,1,finished,18464,0.38,-1,,,False
+gsm8k_test_758,gsm8k,0,1,133,0,6725,1,finished,3717,0.024,-1,,,False
+gsm8k_test_761,gsm8k,0,1,27,0,7429,1,finished,3546,0.016,-1,,,False
+gsm8k_test_788,gsm8k,0,0,,1,32768,0,cut: loop,17159,1.0,15044,0.1474463619402985,119.0,False
+gsm8k_test_795,gsm8k,0,1,\$20,0,5697,1,finished,3152,0.016,-1,,,False
+gsm8k_test_801,gsm8k,0,1,1240,0,9639,1,finished,5335,0.07,-1,,,False
+gsm8k_test_816,gsm8k,0,1,4500,0,1003,1,finished,443,0.0,-1,,,False
+gsm8k_test_829,gsm8k,0,0,,1,32768,0,cut: no loop,13961,0.754,162804,0.9739142898093737,19.0,False
+gsm8k_test_839,gsm8k,0,1,2,0,18628,1,finished,10032,0.42,-1,,,False
+gsm8k_test_858,gsm8k,0,1,3430,0,18454,1,finished,9699,0.304,-1,,,False
+gsm8k_test_861,gsm8k,0,0,,1,32768,0,cut: loop,20832,1.0,37815,0.26444177671068425,8.0,False
+gsm8k_test_871,gsm8k,0,1,48,0,8507,1,finished,4276,0.044,-1,,,False
+gsm8k_test_872,gsm8k,0,1,13.00,0,6777,1,finished,3754,0.014,-1,,,False
+gsm8k_test_889,gsm8k,0,1,15,0,2886,1,finished,1467,0.024,-1,,,False
+gsm8k_test_893,gsm8k,0,1,480,0,7242,1,finished,4130,0.074,-1,,,False
+gsm8k_test_905,gsm8k,0,0,,1,32768,0,cut: loop,18063,1.0,39744,0.3657509968985379,16.0,False
+gsm8k_test_906,gsm8k,0,0,"4 \text{ blue}, 6 \text{ red}",0,12966,1,finished,6923,0.182,-1,,,False
+gsm8k_test_911,gsm8k,0,1,64,0,4154,1,finished,2180,0.024,-1,,,False
+gsm8k_test_917,gsm8k,0,1,12,0,5905,1,finished,3450,0.04,-1,,,False
+gsm8k_test_922,gsm8k,0,0,,1,32768,0,cut: loop,17532,1.0,10670,0.09911554921540656,18.0,False
+gsm8k_test_937,gsm8k,0,1,159,0,5299,1,finished,2813,0.038,-1,,,False
+gsm8k_test_956,gsm8k,0,0,,1,32768,0,cut: no loop,15211,0.168,-1,,,False
+gsm8k_test_963,gsm8k,0,0,,1,32768,0,cut: loop,11718,1.0,26794,0.3332764067970284,8.0,False
+gsm8k_test_965,gsm8k,0,0,,1,32768,0,cut: loop,21421,1.0,13741,0.09386382740263378,71.0,False
+gsm8k_test_966,gsm8k,0,1,48,0,27346,1,finished,13449,0.222,-1,,,False
+gsm8k_test_975,gsm8k,0,1,20,0,14602,1,finished,7643,0.022,-1,,,False
+gsm8k_test_976,gsm8k,0,0,,1,32768,0,cut: whitespace,14796,0.992,311793,0.9345459463114477,125.0,True
+gsm8k_test_981,gsm8k,0,1,7,0,8010,1,finished,4507,0.054,-1,,,False
+gsm8k_test_986,gsm8k,0,0,,1,32768,0,cut: loop,15731,0.998,110809,0.6787077079623506,94.0,False
+gsm8k_test_995,gsm8k,0,1,12,0,12524,1,finished,7418,0.118,-1,,,False
+gsm8k_test_996,gsm8k,0,1,3,0,15871,1,finished,7943,0.044,-1,,,False
+gsm8k_test_1002,gsm8k,0,1,8,0,7793,1,finished,4464,0.01,-1,,,False
+gsm8k_test_1008,gsm8k,0,1,230,0,2416,1,finished,1115,0.0,-1,,,False
+gsm8k_test_1010,gsm8k,0,1,5,0,6267,1,finished,3601,0.008,-1,,,False
+gsm8k_test_1031,gsm8k,0,0,,1,32768,1,cut: loop,18264,1.0,132858,0.7106315385879389,48.0,False
+gsm8k_test_1033,gsm8k,0,0,,1,32768,0,cut: no loop,17251,0.588,-1,,,False
+gsm8k_test_1040,gsm8k,0,1,736,0,15231,1,finished,7528,0.112,-1,,,False
+gsm8k_test_1041,gsm8k,0,1,101,0,4891,1,finished,2696,0.012,-1,,,False
+gsm8k_test_1047,gsm8k,0,1,10,0,8974,1,finished,4697,0.08,-1,,,False
+gsm8k_test_1067,gsm8k,0,0,"24,500",0,4744,1,finished,2448,0.0,-1,,,False
+gsm8k_test_1068,gsm8k,0,0,,1,32768,0,cut: loop,18973,1.0,61710,0.40725508805230415,26.0,False
+gsm8k_test_1074,gsm8k,0,0,,1,32768,0,cut: loop,17345,1.0,41137,0.4119275579651632,42.0,False
+gsm8k_test_1084,gsm8k,0,0,0,0,17556,1,finished,9624,0.048,-1,,,False
+gsm8k_test_1090,gsm8k,0,0,,1,32768,0,cut: loop,13628,1.0,22132,0.28412010865575216,19.0,False
+gsm8k_test_1094,gsm8k,0,0,,1,32768,0,cut: loop,17453,1.0,13572,0.12862547288776796,27.0,False
+gsm8k_test_1106,gsm8k,0,1,5,0,20103,1,finished,12001,0.122,-1,,,False
+gsm8k_test_1107,gsm8k,0,1,360,0,8424,1,finished,4360,0.008,-1,,,False
+gsm8k_test_1112,gsm8k,0,1,5,0,12626,1,finished,7683,0.132,-1,,,False
+gsm8k_test_1114,gsm8k,0,0,,1,32768,0,cut: loop,14094,1.0,22859,0.2850145524242209,7.0,False
+gsm8k_test_1120,gsm8k,0,0,280,0,8206,1,finished,4739,0.026,-1,,,False
+gsm8k_test_1121,gsm8k,0,1,35,0,5788,1,finished,3177,0.02,-1,,,False
+gsm8k_test_1123,gsm8k,0,0,45,0,5888,1,finished,3109,0.042,-1,,,False
+gsm8k_test_1128,gsm8k,0,0,7,0,27712,1,finished,17198,0.068,-1,,,False
+gsm8k_test_1131,gsm8k,0,0,,1,32768,0,cut: loop,18136,0.998,35225,0.3215290418666225,37.0,False
+gsm8k_test_1146,gsm8k,0,0,,1,32768,0,cut: loop,18035,0.998,12160,0.09745950743288219,12.0,False
+gsm8k_test_1148,gsm8k,0,1,9,0,4079,1,finished,2238,0.024,-1,,,False
+gsm8k_test_1162,gsm8k,0,1,3,0,1092,1,finished,526,0.008,-1,,,False
+gsm8k_test_1165,gsm8k,0,0,,1,32768,0,cut: loop,16949,1.0,69187,0.551823869673002,14.0,False
+gsm8k_test_1166,gsm8k,0,0,,1,32768,0,cut: loop,15610,1.0,76452,0.8225982182913543,69.0,False
+gsm8k_test_1175,gsm8k,0,1,16,0,22079,1,finished,12611,0.254,-1,,,False
+gsm8k_test_1178,gsm8k,0,1,17,0,6871,1,finished,3705,0.028,-1,,,False
+gsm8k_test_1179,gsm8k,0,0,,1,32768,1,cut: loop,17369,0.844,102567,0.9388895288561225,257.0,False
+gsm8k_test_1187,gsm8k,0,0,,1,32768,0,cut: loop,16047,1.0,30986,0.23933915211970075,48.0,False
+gsm8k_test_1194,gsm8k,0,1,1200,0,3125,1,finished,1730,0.06,-1,,,False
+gsm8k_test_1202,gsm8k,0,0,,1,32768,0,cut: loop,16131,1.0,41646,0.2269288017861573,55.0,False
+gsm8k_test_1203,gsm8k,0,0,,1,32768,0,cut: loop,22325,1.0,12843,0.08078680885383994,102.0,False
+gsm8k_test_1207,gsm8k,0,1,\$64,0,6548,1,finished,3304,0.056,-1,,,False
+gsm8k_test_1221,gsm8k,0,1,10,0,5065,1,finished,2904,0.048,-1,,,False
+gsm8k_test_1222,gsm8k,0,1,350,0,2454,1,finished,1396,0.016,-1,,,False
+gsm8k_test_1232,gsm8k,0,1,15,0,5334,1,finished,2926,0.006,-1,,,False
+gsm8k_test_1233,gsm8k,0,0,,1,32768,0,cut: loop,10095,1.0,4342,0.06710943695479778,2.0,False
+gsm8k_test_1235,gsm8k,0,1,60,0,10909,1,finished,6000,0.014,-1,,,False
+gsm8k_test_1240,gsm8k,0,0,,1,32768,0,cut: loop,20710,0.998,41313,0.2848379461913732,40.0,False
+gsm8k_test_1241,gsm8k,0,0,,1,32768,0,cut: loop,17349,0.998,14442,0.09825856302617922,23.0,False
+gsm8k_test_1251,gsm8k,0,0,,1,32768,0,cut: loop,18864,0.998,96208,0.45516253911014476,10.0,False
+gsm8k_test_1253,gsm8k,0,1,120,0,4787,1,finished,2670,0.024,-1,,,False
+gsm8k_test_1254,gsm8k,0,0,72,0,24262,1,finished,15618,0.074,-1,,,False
+gsm8k_test_1266,gsm8k,0,1,147,0,1510,1,finished,751,0.008,-1,,,False
+gsm8k_test_1270,gsm8k,0,1,3528,0,31959,1,finished,13558,0.226,-1,,,False
+gsm8k_test_1280,gsm8k,0,1,7,0,5722,1,finished,3235,0.02,-1,,,False
+gsm8k_test_1290,gsm8k,0,1,90,0,7242,1,finished,3571,0.014,-1,,,False
+gsm8k_test_1298,gsm8k,0,1,31,0,10584,1,finished,4553,0.0,-1,,,False
+gsm8k_test_1300,gsm8k,0,0,,1,32768,0,cut: loop,18095,1.0,24579,0.23717381689517913,30.0,False
+gsm8k_test_1311,gsm8k,0,0,,1,32768,0,cut: loop,15517,1.0,28491,0.32927143778207607,8.0,False
+gsm8k_test_1313,gsm8k,0,0,,1,32768,0,cut: loop,14280,1.0,43969,0.5015764029986688,12.0,False
+test/precalculus/807.json,math500,0,1,"(3, \frac{\pi}{2})",0,6404,1,finished,2991,0.02,-1,,,False
+test/intermediate_algebra/1994.json,math500,0,0,,1,32768,0,cut: loop,10127,1.0,55459,0.5470355731225296,10.0,False
+test/algebra/1349.json,math500,0,0,,1,32768,0,cut: loop,15121,1.0,39683,0.40637819240439327,148.0,False
+test/precalculus/927.json,math500,0,0,,1,32768,0,cut: no loop,13527,0.39,-1,,,False
+test/prealgebra/1139.json,math500,0,0,,1,32768,0,cut: loop,17839,0.998,51362,0.5089726334679229,95.0,False
+test/intermediate_algebra/1197.json,math500,0,0,,1,32768,0,cut: loop,15952,1.0,35509,0.3779868297271872,27.0,False
+test/intermediate_algebra/134.json,math500,0,0,,1,32768,0,cut: loop,11681,1.0,25089,0.34795271543601164,4.0,False
+test/geometry/434.json,math500,0,0,,1,32768,0,cut: no loop,15457,0.192,-1,,,False
+test/intermediate_algebra/1000.json,math500,0,0,,1,32768,0,cut: no loop,14109,0.034,-1,,,False
+test/algebra/1098.json,math500,0,1,6+9i,0,2747,1,finished,1332,0.03,-1,,,False
+test/intermediate_algebra/607.json,math500,0,0,,1,32768,0,cut: loop,8752,0.998,46372,0.773013150371641,4.0,False
+test/algebra/2193.json,math500,0,0,,1,32768,0,cut: loop,11849,1.0,28572,0.4061813882790069,4.0,False
+test/algebra/2427.json,math500,0,0,,1,32768,0,cut: loop,14734,1.0,38386,0.24207238405649487,66.0,False
+test/intermediate_algebra/1388.json,math500,0,0,,1,32768,0,cut: no loop,13679,0.132,-1,,,False
+test/counting_and_probability/134.json,math500,0,0,,1,32768,0,cut: no loop,18341,0.508,-1,,,False
+test/intermediate_algebra/428.json,math500,0,0,,1,32768,0,cut: no loop,11037,0.05,-1,,,False
+test/geometry/627.json,math500,0,0,,1,32768,0,cut: no loop,13601,0.044,-1,,,False
+test/algebra/2214.json,math500,0,0,,1,32768,0,cut: loop,16056,1.0,47831,0.4701850582590816,123.0,False
+test/algebra/305.json,math500,0,1,5,0,18424,1,finished,7962,0.06,-1,,,False
+test/number_theory/1055.json,math500,0,0,,1,32768,0,cut: loop,17553,0.912,229521,0.9686538242334435,291.0,False
+test/intermediate_algebra/1217.json,math500,0,1,x^5 - x^4 + x^3 - x^2 + x - 1,0,24180,1,finished,11057,0.242,-1,,,False
+test/algebra/187.json,math500,0,0,,0,16145,1,finished,6521,0.094,-1,,,False
+test/algebra/722.json,math500,0,1,9901,0,11348,1,finished,4138,0.136,-1,,,False
+test/prealgebra/1247.json,math500,0,1,5,0,15018,1,finished,7959,0.086,-1,,,False
+test/intermediate_algebra/956.json,math500,0,0,,1,32768,0,cut: no loop,14212,0.272,-1,,,False
+test/intermediate_algebra/279.json,math500,0,0,,1,32768,0,cut: loop,12472,0.998,39028,0.530445246690734,10.0,False
+test/algebra/2046.json,math500,0,1,x^3 + 3x - 6,0,21193,1,finished,7601,0.098,-1,,,False
+test/prealgebra/1233.json,math500,0,0,,1,32768,0,cut: loop,20372,1.0,73685,0.42592683525656766,17.0,False
+test/precalculus/1313.json,math500,0,0,,1,32768,0,cut: loop,11595,0.998,62886,0.8682257507766655,5.0,False
+test/number_theory/46.json,math500,0,0,,1,32768,0,cut: loop,14935,1.0,93162,0.7467845659163987,8.0,False
+test/intermediate_algebra/623.json,math500,0,0,,1,32768,0,cut: no loop,15219,0.17,-1,,,False
+test/algebra/1004.json,math500,0,1,4,0,5263,1,finished,2535,0.042,-1,,,False
+test/prealgebra/192.json,math500,0,1,2,0,2974,1,finished,1217,0.024,-1,,,False
+test/intermediate_algebra/1849.json,math500,0,0,,1,32768,0,cut: loop,14158,0.998,32117,0.4829340682637269,26.0,False
+test/algebra/1035.json,math500,0,1,3,0,18685,1,finished,9578,0.038,-1,,,False
+test/intermediate_algebra/2046.json,math500,0,0,,1,32768,0,cut: loop,11880,1.0,30863,0.4760380695696117,20.0,False
+test/algebra/893.json,math500,0,0,,1,32768,0,cut: loop,13325,0.998,63405,0.4523201681934224,8.0,False
+test/geometry/353.json,math500,0,0,,1,32768,0,cut: loop,19198,0.998,20652,0.18930748788494606,109.0,False
+test/algebra/2023.json,math500,0,1,1,0,15782,1,finished,8147,0.06,-1,,,False
+test/algebra/873.json,math500,0,0,,1,32768,0,cut: no loop,14306,0.188,-1,,,False
+test/intermediate_algebra/662.json,math500,0,0,,1,32768,0,cut: loop,11148,1.0,43757,0.6735481554618077,66.0,False
+test/prealgebra/105.json,math500,0,1,east,0,21777,1,finished,11710,0.006,-1,,,False
+test/prealgebra/1924.json,math500,0,1,2k + 2,0,5888,1,finished,3048,0.06,-1,,,False
+test/intermediate_algebra/582.json,math500,0,0,,1,32768,0,cut: no loop,10059,0.042,-1,,,False
+test/prealgebra/1804.json,math500,0,0,,1,32768,0,cut: loop,11724,0.998,31997,0.41853716821712045,34.0,False
+test/intermediate_algebra/515.json,math500,0,1,4/3,0,10879,1,finished,5202,0.054,-1,,,False
+test/precalculus/44.json,math500,0,0,,1,32768,0,cut: no loop,10013,0.45,-1,,,False
+test/intermediate_algebra/1898.json,math500,0,1,-5,0,17484,1,finished,6332,0.022,-1,,,False
+test/algebra/1332.json,math500,0,1,9,0,4967,1,finished,2280,0.002,-1,,,False
+test/algebra/246.json,math500,0,1,8,0,8757,1,finished,3797,0.014,-1,,,False
+test/prealgebra/1686.json,math500,0,1,4,0,15369,1,finished,7504,0.048,-1,,,False
+test/counting_and_probability/430.json,math500,0,0,,1,32768,0,cut: loop,21300,1.0,38730,0.3143286526088386,32.0,False
+test/number_theory/156.json,math500,0,0,,1,32768,0,cut: no loop,13754,0.264,-1,,,False
+test/counting_and_probability/159.json,math500,0,0,,1,32768,0,cut: loop,16994,1.0,31387,0.3208335786189439,69.0,False
+test/precalculus/477.json,math500,0,0,,1,32768,0,cut: no loop,13999,0.146,-1,,,False
+test/intermediate_algebra/966.json,math500,0,0,,1,32768,0,cut: no loop,11465,0.114,-1,,,False
+test/algebra/988.json,math500,0,1,11,0,16250,1,finished,5396,0.048,-1,,,False
+test/number_theory/931.json,math500,0,1,49,0,27912,1,finished,12570,0.024,-1,,,False
+test/intermediate_algebra/964.json,math500,0,0,,1,32768,0,cut: loop,6412,0.998,5373,0.15565964090554255,2.0,False
+test/counting_and_probability/230.json,math500,0,0,,1,32768,0,cut: no loop,14088,0.056,-1,,,False
+test/geometry/880.json,math500,0,0,,1,32768,0,cut: loop,17074,1.0,62345,0.30157614109099434,42.0,False
+test/intermediate_algebra/1410.json,math500,0,0,,1,32768,0,cut: no loop,13525,0.23,-1,,,False
+test/algebra/2570.json,math500,0,1,2107,0,9802,1,finished,4122,0.014,-1,,,False
+test/algebra/621.json,math500,0,1,3.21,0,13922,1,finished,6519,0.006,-1,,,False
+test/algebra/1255.json,math500,0,1,6,0,1195,1,finished,571,0.038,-1,,,False
+test/prealgebra/1003.json,math500,0,0,,1,32768,0,cut: loop,17219,1.0,30373,0.15663490587961887,13.0,False
+test/counting_and_probability/181.json,math500,0,0,,1,32768,0,cut: loop,17694,1.0,46708,0.3101713122632442,134.0,False
+test/algebra/297.json,math500,0,0,,1,32768,0,cut: loop,12566,1.0,48541,0.65148499084322,21.0,False
+test/prealgebra/1272.json,math500,0,1,\frac{13}{15},0,3169,1,finished,1581,0.024,-1,,,False
+test/algebra/841.json,math500,0,1,350,0,5378,1,finished,2245,0.008,-1,,,False
+test/algebra/686.json,math500,0,0,,1,32768,0,cut: no loop,10859,0.1,-1,,,False
+test/intermediate_algebra/991.json,math500,0,0,,1,32768,0,cut: no loop,10647,0.06,-1,,,False
+test/geometry/65.json,math500,0,0,,1,32768,0,cut: no loop,14455,0.202,-1,,,False
+test/algebra/1082.json,math500,0,1,23,0,24685,1,finished,8736,0.054,-1,,,False
+test/intermediate_algebra/183.json,math500,0,0,,1,32768,0,cut: no loop,12210,0.068,-1,,,False
+test/algebra/2199.json,math500,0,1,7,0,3762,1,finished,1870,0.002,-1,,,False
+test/algebra/733.json,math500,0,0,,1,32768,0,cut: no loop,13320,0.378,-1,,,False
+test/counting_and_probability/51.json,math500,0,0,,1,32768,1,cut: loop,17095,0.988,228448,0.9569288389513109,62.0,False
+test/geometry/221.json,math500,0,0,,1,32768,1,cut: no loop,14851,0.306,-1,,,False
+test/intermediate_algebra/1422.json,math500,0,0,,1,32768,0,cut: no loop,14564,0.226,-1,,,False
+test/counting_and_probability/508.json,math500,0,0,,1,32768,0,cut: loop,16829,0.998,108568,0.9404945904173106,6.0,False
+test/algebra/291.json,math500,0,0,,1,32768,0,cut: loop,19878,1.0,5893,0.04831160988375019,24.0,False
+test/intermediate_algebra/1555.json,math500,0,1,12,0,13259,1,finished,5475,0.074,-1,,,False
+test/precalculus/263.json,math500,0,0,,1,32768,0,cut: loop,11504,1.0,68364,0.8665738888405671,72.0,False
+test/precalculus/541.json,math500,0,1,"(1.5, -13)",0,12269,1,finished,5733,0.068,-1,,,False
+test/algebra/2102.json,math500,0,0,,1,32768,0,cut: loop,18661,1.0,7363,0.06593760051463493,19.0,False
+test/intermediate_algebra/102.json,math500,0,0,,1,32768,0,cut: loop,8566,0.998,47451,0.7420259376095338,15.0,False
+test/counting_and_probability/765.json,math500,0,0,,1,32768,0,cut: loop,17854,1.0,106629,0.487701014176052,58.0,False
+test/algebra/864.json,math500,0,1,"(-1, 6)",0,3811,1,finished,1801,0.018,-1,,,False
+test/geometry/547.json,math500,0,0,,1,32768,0,cut: no loop,15466,0.198,-1,,,False
+test/precalculus/1056.json,math500,0,0,,1,32768,0,cut: loop,10936,0.998,48022,0.7437093970171105,6.0,False
+test/prealgebra/2057.json,math500,0,1,90,0,22624,1,finished,13553,0.06,-1,,,False
+test/algebra/1578.json,math500,0,1,10,0,28106,1,finished,12224,0.056,-1,,,False
+test/intermediate_algebra/1837.json,math500,0,0,,1,32768,0,cut: no loop,11934,0.232,-1,,,False
+test/geometry/229.json,math500,0,0,,1,32768,0,cut: loop,22434,1.0,6831,0.052392205823337944,8.0,False
+test/algebra/2626.json,math500,0,0,,1,32768,0,cut: loop,11180,0.998,84432,0.6192607178018438,5.0,False
+test/geometry/254.json,math500,0,1,3,0,6279,1,finished,3361,0.034,-1,,,False
+test/prealgebra/1251.json,math500,0,0,,1,32768,1,cut: no loop,17085,0.632,-1,,,False
+test/intermediate_algebra/1210.json,math500,0,0,,1,32768,0,cut: no loop,10438,0.072,-1,,,False
+test/algebra/1787.json,math500,0,0,,1,32768,0,cut: loop,20327,1.0,29765,0.25044291338582675,44.0,False
+test/number_theory/1065.json,math500,0,0,,1,32768,0,cut: no loop,12156,0.09,-1,,,False
+test/prealgebra/1458.json,math500,0,1,\frac{1}{8},0,11360,1,finished,6272,0.046,-1,,,False
+test/counting_and_probability/1009.json,math500,0,0,,1,32768,0,cut: loop,18328,1.0,26096,0.2481851427323836,35.0,False
+test/prealgebra/1742.json,math500,0,0,\frac{33}{101},0,3730,1,finished,1739,0.0,-1,,,False
+test/geometry/226.json,math500,0,0,,1,32768,0,cut: loop,17691,1.0,28088,0.24638090929653925,27.0,False
+test/algebra/2551.json,math500,0,1,10,0,25084,1,finished,13313,0.542,-1,,,False
+test/algebra/346.json,math500,0,1,7,0,11350,1,finished,4967,0.024,-1,,,False
+test/number_theory/1287.json,math500,0,0,,1,32768,0,cut: loop,14531,1.0,54032,0.6511291655191407,29.0,False
+test/intermediate_algebra/1411.json,math500,0,0,,1,32768,0,cut: no loop,13653,0.054,-1,,,False
+test/number_theory/631.json,math500,0,0,,1,32768,0,cut: loop,19367,0.998,24744,0.20170454545454544,21.0,False
+test/intermediate_algebra/1300.json,math500,0,0,,1,32768,0,cut: no loop,10647,0.136,-1,,,False
+test/algebra/634.json,math500,0,1,4,0,23498,1,finished,9739,0.056,-1,,,False
+test/precalculus/881.json,math500,0,0,,1,32768,0,cut: no loop,10285,0.272,-1,,,False
+test/counting_and_probability/339.json,math500,0,0,,1,32768,0,cut: loop,21070,1.0,37942,0.2825808289417462,40.0,False
+test/prealgebra/465.json,math500,0,0,,1,32768,0,cut: loop,10576,1.0,41217,0.5889866590973603,8.0,False
+test/intermediate_algebra/446.json,math500,0,0,,1,32768,0,cut: loop,10496,1.0,48295,0.7434455143483649,11.0,False
+test/number_theory/203.json,math500,0,0,,1,32768,0,cut: whitespace,11335,0.0,-1,,,True
+test/number_theory/911.json,math500,0,0,,1,32768,0,cut: loop,11220,0.998,21992,0.30928386694015875,7.0,False
+test/intermediate_algebra/1714.json,math500,0,1,"(5, \infty)",0,4782,1,finished,2443,0.02,-1,,,False
+test/prealgebra/1423.json,math500,0,1,12\pi,0,19333,1,finished,10674,0.026,-1,,,False
+test/intermediate_algebra/2152.json,math500,0,0,,1,32768,0,cut: no loop,13490,0.056,-1,,,False
+test/prealgebra/954.json,math500,0,1,10,0,10156,1,finished,5038,0.012,-1,,,False
+test/counting_and_probability/870.json,math500,0,0,,1,32768,0,cut: loop,12134,1.0,101539,0.6168879360105549,12.0,False
+test/geometry/465.json,math500,0,0,,1,32768,0,cut: no loop,15929,0.238,-1,,,False
+test/precalculus/742.json,math500,0,0,,1,32768,0,cut: no loop,13059,0.18,-1,,,False
+test/intermediate_algebra/117.json,math500,0,0,,1,32768,0,cut: loop,14941,1.0,66568,0.5189500468729075,23.0,False
+test/prealgebra/1973.json,math500,0,1,4,0,4801,1,finished,2256,0.008,-1,,,False
+test/counting_and_probability/216.json,math500,0,0,,1,32768,0,cut: loop,13932,0.998,47673,0.5910233393177737,37.0,False
+test/intermediate_algebra/190.json,math500,0,0,,1,32768,0,cut: loop,14775,1.0,31665,0.3570557963163597,7.0,False
+test/intermediate_algebra/776.json,math500,0,0,,1,32768,0,cut: loop,14069,1.0,53437,0.6149907552268525,7.0,False
+test/algebra/1457.json,math500,0,1,-120,0,13090,1,finished,5688,0.054,-1,,,False
+test/number_theory/483.json,math500,0,0,,1,32768,0,cut: loop,9698,1.0,18461,0.27427510060881233,6.0,False
+test/intermediate_algebra/1566.json,math500,0,0,,1,32768,0,cut: no loop,15578,0.17,-1,,,False
+test/intermediate_algebra/1572.json,math500,0,0,,1,32768,1,cut: loop,16357,1.0,116926,0.6450152905198777,62.0,False
+test/algebra/1529.json,math500,0,0,,1,32768,0,cut: loop,13707,1.0,70961,0.7699270072992701,2.0,False
+test/algebra/1547.json,math500,0,1,6r^2 - 4r - 24,0,2522,1,finished,1003,0.0,-1,,,False
+test/counting_and_probability/116.json,math500,0,1,4495,0,10100,1,finished,3740,0.0,-1,,,False
+test/number_theory/686.json,math500,0,1,4,0,5796,1,finished,2496,0.022,-1,,,False
+test/precalculus/1281.json,math500,0,0,,1,32768,0,cut: loop,12029,0.998,52775,0.7024621527200133,12.0,False
+test/algebra/1078.json,math500,0,0,,1,32768,0,cut: loop,11539,0.998,40797,0.7233784252514741,6.0,False
+test/prealgebra/1353.json,math500,0,0,,1,32768,0,cut: no loop,16686,0.182,-1,,,False
+test/intermediate_algebra/860.json,math500,0,0,,1,32768,0,cut: no loop,12679,0.202,-1,,,False
+test/intermediate_algebra/1407.json,math500,0,0,,1,32768,0,cut: loop,9506,1.0,26431,0.45067901884408884,4.0,False
+test/algebra/251.json,math500,0,1,2,0,4019,1,finished,1931,0.082,-1,,,False
+test/intermediate_algebra/690.json,math500,0,0,,1,32768,1,cut: no loop,17255,0.264,-1,,,False
+test/number_theory/109.json,math500,0,0,,1,32768,0,cut: no loop,12316,0.168,-1,,,False
+test/algebra/1199.json,math500,0,1,1,0,9289,1,finished,4093,0.016,-1,,,False
+test/precalculus/1289.json,math500,0,1,-41,0,1742,1,finished,781,0.016,-1,,,False
+test/intermediate_algebra/955.json,math500,0,0,,1,32768,0,cut: no loop,13405,0.228,-1,,,False
+test/geometry/538.json,math500,0,1,"(8, -2)",0,29036,1,finished,13436,0.044,-1,,,False
+test/prealgebra/1865.json,math500,0,0,,1,32768,0,cut: loop,18278,1.0,116446,0.36971156477477973,36.0,False
+test/intermediate_algebra/1111.json,math500,0,0,,1,32768,0,cut: loop,18413,1.0,163076,0.4148103879169836,91.0,False
+test/algebra/101.json,math500,0,1,"[-2, 7]",0,23055,1,finished,10242,0.05,-1,,,False
+test/algebra/170.json,math500,0,0,,1,32768,0,cut: no loop,14176,0.0,-1,,,False
+test/algebra/2277.json,math500,0,0,,1,32768,0,cut: loop,12660,0.984,81028,0.9520271872283252,28.0,False
+test/algebra/114.json,math500,0,1,4,0,7794,1,finished,2854,0.008,-1,,,False
+test/number_theory/928.json,math500,0,0,,1,32768,0,cut: no loop,13501,0.726,100638,0.9718393360011857,49.0,False
+test/number_theory/132.json,math500,0,1,0,0,11231,1,finished,5107,0.072,-1,,,False
+test/intermediate_algebra/1797.json,math500,0,0,,1,32768,0,cut: no loop,14502,0.306,-1,,,False
+test/algebra/2391.json,math500,0,1,10,0,14858,1,finished,6508,0.022,-1,,,False
+test/number_theory/769.json,math500,0,1,9,0,26023,1,finished,8460,0.042,-1,,,False
+test/algebra/1796.json,math500,0,0,,1,32768,0,cut: no loop,14632,0.278,-1,,,False
+test/precalculus/145.json,math500,0,0,,1,32768,0,cut: no loop,11994,0.194,-1,,,False
+test/precalculus/1202.json,math500,0,0,,1,32768,0,cut: loop,11378,1.0,62445,0.8765280098496174,5.0,False
+test/number_theory/1002.json,math500,0,0,,1,32768,0,cut: no loop,11919,0.072,-1,,,False
+test/algebra/1339.json,math500,0,1,600,0,7442,1,finished,2484,0.012,-1,,,False
+test/intermediate_algebra/121.json,math500,0,0,,1,32768,0,cut: loop,10550,1.0,64135,0.8797306269562744,13.0,False
+test/prealgebra/2019.json,math500,0,1,4.5,0,1956,1,finished,1033,0.0,-1,,,False
+test/counting_and_probability/10.json,math500,0,1,4,0,28864,1,finished,8814,0.042,-1,,,False
+test/algebra/1553.json,math500,0,0,,1,32768,0,cut: loop,18048,1.0,31537,0.2371265450917355,17.0,False
+test/intermediate_algebra/199.json,math500,0,0,,1,32768,0,cut: loop,10726,0.998,39927,0.6051870510308798,6.0,False
+test/algebra/2080.json,math500,0,1,14,0,6811,1,finished,3005,0.152,-1,,,False
+test/algebra/1343.json,math500,0,0,,1,32768,0,cut: loop,12213,1.0,19918,0.21972800262166148,20.0,False
+test/counting_and_probability/731.json,math500,0,0,,1,32768,0,cut: loop,13989,0.998,59412,0.5367615505650122,12.0,False
+test/algebra/2430.json,math500,0,1,8,0,20286,1,finished,5962,0.042,-1,,,False
+test/prealgebra/996.json,math500,0,1,9,0,10603,1,finished,5250,0.072,-1,,,False
+test/number_theory/1000.json,math500,0,1,44,0,19613,1,finished,8181,0.062,-1,,,False
+test/algebra/2789.json,math500,0,0,,1,32768,0,cut: loop,13503,0.998,14424,0.1838322465915827,12.0,False
+test/number_theory/13.json,math500,0,0,,1,32768,0,cut: loop,12223,0.998,52516,0.660690897184021,17.0,False
+test/algebra/1814.json,math500,0,1,143,0,13521,1,finished,6289,0.072,-1,,,False
+test/intermediate_algebra/1102.json,math500,0,1,"-2, 1",0,27756,1,finished,10622,0.108,-1,,,False
+test/algebra/2780.json,math500,0,1,18.9,0,18053,1,finished,7515,0.034,-1,,,False
+test/prealgebra/914.json,math500,0,0,,1,32768,0,cut: loop,15293,1.0,130723,0.5493916001570064,14.0,False
+test/algebra/824.json,math500,0,1,12,0,16617,1,finished,6890,0.016,-1,,,False
+test/number_theory/679.json,math500,0,0,,1,32768,0,cut: loop,17015,0.998,22666,0.22077845719661335,15.0,False
+test/intermediate_algebra/834.json,math500,0,1,9,0,24345,1,finished,9677,0.042,-1,,,False
+test/precalculus/703.json,math500,0,0,,1,32768,0,cut: loop,12074,1.0,49643,0.8395624430264357,158.0,False
+test/algebra/435.json,math500,0,1,25,0,12942,1,finished,4125,0.04,-1,,,False
+test/intermediate_algebra/752.json,math500,0,0,,1,32768,0,cut: loop,13645,0.998,45562,0.5487608153688224,43.0,False
+test/prealgebra/1252.json,math500,0,0,900,0,17267,1,finished,9926,0.148,-1,,,False
+test/precalculus/1252.json,math500,0,1,1,0,23815,1,finished,8896,0.03,-1,,,False
+test/intermediate_algebra/1467.json,math500,0,0,,1,32768,0,cut: loop,11505,0.998,29564,0.40598364933031833,5.0,False
+test/number_theory/1090.json,math500,0,0,,1,32768,0,cut: loop,10975,1.0,36499,0.30424872355944566,5.0,False
+test/precalculus/1082.json,math500,0,0,,1,32768,0,cut: no loop,14248,0.124,-1,,,False
+test/intermediate_algebra/101.json,math500,0,0,,1,32768,0,cut: no loop,10493,0.046,-1,,,False
+test/counting_and_probability/199.json,math500,0,0,,1,32768,0,cut: loop,13946,1.0,99344,0.8044336035583615,56.0,False
+test/intermediate_algebra/1350.json,math500,0,0,,1,32768,0,cut: loop,14188,1.0,133475,0.8154573020238347,46.0,False
+test/precalculus/356.json,math500,0,1,y = -2x,0,10734,1,finished,4818,0.008,-1,,,False
+test/intermediate_algebra/1930.json,math500,0,0,,1,32768,0,cut: loop,13171,0.998,55681,0.8533880279550289,30.0,False
+test/geometry/561.json,math500,0,0,,1,32768,0,cut: loop,18147,0.998,178598,0.778335170893054,93.0,False

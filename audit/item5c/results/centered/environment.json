@@ -1,0 +1,12 @@
+{
+  "vllm": "0.34.0",
+  "torch": "2.14.0",
+  "transformers": "5.22.1",
+  "gpu": "NVIDIA GeForce RTX 4090, GPU-0996dcb9-2b4d-1c94-2428-9ef1bdf0634a, 595.71.05",
+  "model_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "inputs_sha256": {
+    "centered.npz": "e080dc23d91664cf7756ad8fe25ccc310e506909532aef3389d05db1e08f59aa",
+    "steering_plugin.py": "0c8af6cc12a4eb1d4fbc065e0738409c839cc0eef6469caa275f2732ffe86538",
+    "problems_test.jsonl": "be20cb2fa452727d3ce620237688ac6f93acf1157458f47d8c8a994ff26a34b9"
+  }
+}

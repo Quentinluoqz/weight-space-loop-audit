@@ -1,0 +1,7 @@
+reference,source,base_wrong,both,new_only,reference_only,neither,union
+hand_a6,all,353,1,0,153,199,154
+p50c,all,353,0,1,184,168,185
+hand_a6,gsm8k,169,0,0,96,73,96
+p50c,gsm8k,169,0,0,116,53,116
+hand_a6,math500,184,1,0,57,126,58
+p50c,math500,184,0,1,68,115,69

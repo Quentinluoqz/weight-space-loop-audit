@@ -1,0 +1,13 @@
+{
+  "layer1": 15,
+  "layer2": 23,
+  "k": 128,
+  "alpha": 9,
+  "dlogp_rep": -0.38820400299228935,
+  "dlogp_fin": -0.15098470076918602,
+  "proxy": -0.23721930222310333,
+  "selection_rule": "minimize edited-minus-base mean dlogp_rep minus mean dlogp_fin; ties: k, alpha, layer1, layer2",
+  "ranked_candidates": 90,
+  "practice_manifest_sha256": "4ece50485dd89d480285c2c0786a26271d61288045f97413d52e214351c1cee8",
+  "ranking_sha256": "f1f3aafbaf98cfa76afbe0b88c83a711ce590ace84d600ec70549435814b4dd4"
+}

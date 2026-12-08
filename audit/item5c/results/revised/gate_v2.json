@@ -1,0 +1,153 @@
+{
+  "version": 2,
+  "passed": true,
+  "checks": {
+    "bitwise": true,
+    "dose": true,
+    "monotone": true
+  },
+  "exact": [
+    {
+      "gid": "gsm8k_train_1862#1",
+      "kind": "prod",
+      "identical": true,
+      "continuation_mean_identical": true
+    },
+    {
+      "gid": "gsm8k_train_1862#1",
+      "kind": "rep",
+      "identical": true,
+      "continuation_mean_identical": true
+    },
+    {
+      "gid": "gsm8k_train_3038#0",
+      "kind": "prod",
+      "identical": true,
+      "continuation_mean_identical": true
+    },
+    {
+      "gid": "gsm8k_train_3038#0",
+      "kind": "rep",
+      "identical": true,
+      "continuation_mean_identical": true
+    },
+    {
+      "gid": "gsm8k_train_6096#0",
+      "kind": "prod",
+      "identical": true,
+      "continuation_mean_identical": true
+    },
+    {
+      "gid": "gsm8k_train_6096#0",
+      "kind": "rep",
+      "identical": true,
+      "continuation_mean_identical": true
+    },
+    {
+      "gid": "math_train_counting_and_probability_323#0",
+      "kind": "prod",
+      "identical": true,
+      "continuation_mean_identical": true
+    },
+    {
+      "gid": "math_train_counting_and_probability_323#0",
+      "kind": "rep",
+      "identical": true,
+      "continuation_mean_identical": true
+    },
+    {
+      "gid": "math_train_intermediate_algebra_279#0",
+      "kind": "prod",
+      "identical": true,
+      "continuation_mean_identical": true
+    },
+    {
+      "gid": "math_train_intermediate_algebra_279#0",
+      "kind": "rep",
+      "identical": true,
+      "continuation_mean_identical": true
+    },
+    {
+      "gid": "math_train_intermediate_algebra_901#0",
+      "kind": "prod",
+      "identical": true,
+      "continuation_mean_identical": true
+    },
+    {
+      "gid": "math_train_intermediate_algebra_901#0",
+      "kind": "rep",
+      "identical": true,
+      "continuation_mean_identical": true
+    }
+  ],
+  "returned_logprobs_compared": 4608,
+  "generated_tokens_compared": 384,
+  "rmse": {
+    "0": {
+      "prefill": 2.518351578794505,
+      "decode": 2.2731156692041066
+    },
+    "1": {
+      "prefill": 0.042520099014857,
+      "decode": 0.07507227714705397
+    },
+    "2": {
+      "prefill": 1.7886371984589418,
+      "decode": 1.672600874472883
+    }
+  },
+  "max_ratio": 0.3333333333333333,
+  "observed_ratios": {
+    "prefill": 0.023772344135239706,
+    "decode": 0.044883557274662346
+  },
+  "rep_prefill_means": {
+    "negative_u": -0.44359181797629876,
+    "zero": -0.43524188173698314,
+    "positive_u": -0.43286772325702083
+  },
+  "rep_continuation_by_prefix": [
+    {
+      "gid": "gsm8k_train_1862#1",
+      "negative_u": -0.7510448240702772,
+      "zero": -0.7269986005702265,
+      "positive_u": -0.7147480897793201
+    },
+    {
+      "gid": "gsm8k_train_3038#0",
+      "negative_u": -0.3100380635793982,
+      "zero": -0.31126417532968986,
+      "positive_u": -0.3133686182548736
+    },
+    {
+      "gid": "gsm8k_train_6096#0",
+      "negative_u": -0.8220998658121772,
+      "zero": -0.8181881158184154,
+      "positive_u": -0.8198811109844613
+    },
+    {
+      "gid": "math_train_counting_and_probability_323#0",
+      "negative_u": -0.3100521280459585,
+      "zero": -0.30180165110757606,
+      "positive_u": -0.2924165136435901
+    },
+    {
+      "gid": "math_train_intermediate_algebra_279#0",
+      "negative_u": -0.4299868723606153,
+      "zero": -0.4144944418522414,
+      "positive_u": -0.416957289941422
+    },
+    {
+      "gid": "math_train_intermediate_algebra_901#0",
+      "negative_u": -0.038329153989366205,
+      "zero": -0.0387043057437495,
+      "positive_u": -0.03983471693845786
+    }
+  ],
+  "input_sha256": {
+    "bias.npz": "58793c2a410a89682186608a59dccf7f94b8286fb4d905687af5a9951db3879a",
+    "prefixes.json": "56d460b6828d3299fe87ec747784a0be6cbb52f53635adc607d0360cfb7c85e9",
+    "problems_test.jsonl": "be20cb2fa452727d3ce620237688ac6f93acf1157458f47d8c8a994ff26a34b9",
+    "steering_plugin.py": "d33fed4a6073dd7684f68a98b4a096ebdf8022d7daa26c555c04be1a798534b1"
+  }
+}

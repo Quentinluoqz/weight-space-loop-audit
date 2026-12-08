@@ -1,0 +1,10 @@
+{
+  "model.language_model.layers.15.mlp.down_proj.weight": [
+    "ef60d2c687bab19464dca9c8bfd7777e46ad226df0c9e25643b0bab04b5a1cca",
+    "3660cc569f47692080b37fe644902f25ebaa7dda28cac607153ed0e63d076e30"
+  ],
+  "model.language_model.layers.19.mlp.down_proj.weight": [
+    "638eedeb701b94aa861f4438e615c07ec6c60ee703db1bfee2de577bb6498c3e",
+    "eeae8a816c309d6fd15a1e2c22b9f77d6049790aa60ef2fa6704629c7cdff63a"
+  ]
+}

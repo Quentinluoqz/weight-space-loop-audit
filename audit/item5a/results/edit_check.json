@@ -1,0 +1,24 @@
+[
+  {
+    "layer": 14,
+    "shape": [
+      769,
+      3584
+    ],
+    "training_rep": 289,
+    "matched_64": true,
+    "bf16_changed_columns": 64,
+    "relative_delta_norm": 0.0828138888080721
+  },
+  {
+    "layer": 18,
+    "shape": [
+      769,
+      3584
+    ],
+    "training_rep": 289,
+    "matched_64": true,
+    "bf16_changed_columns": 64,
+    "relative_delta_norm": 0.06838485200161584
+  }
+]

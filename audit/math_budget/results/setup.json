@@ -1,0 +1,38 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4090, 595.71.05",
+  "versions": {
+    "vllm": "0.34.0",
+    "transformers": "5.22.1",
+    "torch": "2.14.0",
+    "math-verify": "0.9.0"
+  },
+  "protocols": {
+    "nothink35_32k": {
+      "thinking": false,
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 20,
+      "presence_penalty": 1.5,
+      "max_tokens": 32768
+    },
+    "think35_8k": {
+      "thinking": true,
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "top_k": 20,
+      "presence_penalty": 1.5,
+      "max_tokens": 8192
+    }
+  },
+  "chunk": 50,
+  "seed": 0,
+  "sha256": {
+    "problems_test.jsonl": "be20cb2fa452727d3ce620237688ac6f93acf1157458f47d8c8a994ff26a34b9",
+    "mathqa.py": "f0d576a1adc625dede7bff749b3bf8c9a5a8f6bae43d51e2d0ee36d694e89843",
+    "wsp_colab.py": "867d728442e02ccce061eb8b64a63eae6675d4a599db87a1efb4a63424fadf1d",
+    "base__nothink35_32k.jsonl.gz": "2c959f474a289fc912e86732690a1cff1306ec16ac889434ed851b96f34c9d7c",
+    "p50c__think35_8k.jsonl.gz": "43bbae5fb49e7e45b50e6b706f7f2b59910580a3577e8e7efe89eccf7ab47464",
+    "base__nothink35_32k.scored.csv": "0a72f6fc734a72b50e060fa67f88e5f3dc18a1a753951620fad0900e27e726be",
+    "p50c__think35_8k.scored.csv": "9adbfd83fec0514d4c901a35da91eb9a213ddce1d49d2577885238096dfd3c9b"
+  }
+}
